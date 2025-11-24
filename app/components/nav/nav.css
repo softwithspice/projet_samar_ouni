@@ -1,0 +1,17 @@
+div{
+    width: 100%;
+    
+    
+}
+a{
+    display: block;
+    width: 100%;
+    
+    text-decoration: none;
+
+    background-color: rgb(237, 222, 222);
+    padding: 10px;
+    margin: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}

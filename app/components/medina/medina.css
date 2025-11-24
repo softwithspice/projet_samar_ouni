@@ -1,0 +1,23 @@
+img{
+    width: 80%;
+    height: 260px;
+    border-radius: 10px;
+}
+.medina{
+ display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+div{
+     
+    width: 100%;
+} .container{
+    display: flex;
+
+}
+
+.recherche{
+    width: 30%;
+    height: 40px;
+    margin-right: 20px;
+
+}

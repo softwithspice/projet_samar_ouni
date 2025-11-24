@@ -1,0 +1,210 @@
+{
+  "medinas": [
+    {
+      "id": "medina-tunis",
+      "nom": "Médina de Tunis",
+      "photo": "images-tunis/medina.jpg",
+      "DateCreation": "1098-01-01T00:00:00.000Z",
+      "Ouvert": true,
+      "localisation": "Tunis, Tunisie",
+      "MontantPrevu": 0,
+      "latitude": 36.8008,
+      "longitude": 10.1800,
+      "activites": [
+        { "id": "t1", "nom": "Visite de la Mosquée Zitouna", "description": "Découverte de la grande mosquée Zitouna, cœur spirituel de la médina.", "prix": 15, "ouvert": true, "photo": "images-tunis/zitouna.jpg" },
+        { "id": "t2", "nom": "Souks et artisanat", "description": "Balade dans les souks pour voir les artisans du cuir, céramique, poterie.", "prix": 0, "ouvert": true, "photo": "images-tunis/artisanat.jpg" },
+        { "id": "t3", "nom": "Visite des palais historiques", "description": "Visite de Dar Lasram, Dar Hussein, et d’autres palais.", "prix": 20, "ouvert": true, "photo": "images-tunis/dar.jpg" }
+      ],
+      "comments": [
+        { "nom": "Utilisateur1", "message": "Une ambiance authentique, un vrai voyage dans le temps." },
+        { "nom": "Utilisateur2", "message": "Les rues sont pleines de charme mais parfois très étroites." }
+      ]
+    },
+    {
+      "id": "medina-sousse",
+      "nom": "Médina de Sousse",
+      "photo": "images-tunis/sousse.jpg",
+      "DateCreation": "1000-01-01T00:00:00.000Z",
+      "Ouvert": true,
+      "localisation": "Sousse, Tunisie",
+      "MontantPrevu": 5,
+      "latitude": 35.8256,
+      "longitude": 10.6360,
+      "activites": [
+        { "id": "s1", "nom": "Visite des remparts", "description": "Se promener sur les remparts pour avoir une vue panoramique de la ville.", "prix": 5, "ouvert": true, "photo": "images-tunis/rempart.jpg" },
+        { "id": "s2", "nom": "Ribat de Sousse", "description": "Visite du ribat, forteresse religieuse et militaire historique.", "prix": 10, "ouvert": true, "photo": "images-tunis/ribat.jfif" },
+        { "id": "s3", "nom": "Souk de la médina", "description": "Découverte des souks traditionnels : tapis, épices, artisanat.", "prix": 0, "ouvert": true, "photo": "images-tunis/souk.jpg" }
+      ],
+      "comments": [
+        { "nom": "Utilisateur1", "message": "J’adore les petites ruelles, elles sont si vivantes." },
+        { "nom": "Utilisateur2", "message": "Le ribat est un endroit très spirituel et impressionnant." }
+      ]
+    },
+    {
+      "id": "medina-kairouan",
+      "nom": "Médina de Kairouan",
+      "photo": "images-tunis/kairouan.jpg",
+      "DateCreation": "1070-01-01T00:00:00.000Z",
+      "Ouvert": true,
+      "localisation": "Kairouan, Tunisie",
+      "MontantPrevu": 3,
+      "latitude": 35.6781,
+      "longitude": 10.0963,
+      "activites": [
+        { "id": "k1", "nom": "Grande Mosquée d’Okba", "description": "Visite de la mosquée Okba Ibn Nafaa, un des hauts-lieux religieux.", "prix": 3, "ouvert": true, "photo": "images-tunis/okba.jpg" },
+        { "id": "k2", "nom": "Souk de Kairouan", "description": "Shopping dans les souks traditionnels : tapis, poterie, bijoux.", "prix": 0, "ouvert": true, "photo": "images-tunis/souk-kr.jpg" },
+        { "id": "k3", "nom": "Visite des médersas", "description": "Découverte des anciennes écoles coraniques de la médina.", "prix": 2, "ouvert": true, "photo": "images-tunis/ecole.jpg" }
+      ],
+      "comments": [
+        { "nom": "Utilisateur1", "message": "La ville est très paisible, pleine de recueillement." },
+        { "nom": "Utilisateur2", "message": "Les tapis que j’ai vus étaient incroyables." }
+      ]
+    },
+    {
+      "id": "medina-sfax",
+      "nom": "Médina de Sfax",
+      "photo": "images-tunis/sfax.jpeg",
+      "DateCreation": "1049-01-01T00:00:00.000Z",
+      "Ouvert": true,
+      "localisation": "Sfax, Tunisie",
+      "MontantPrevu": 0,
+      "latitude": 34.7406,
+      "longitude": 10.7603,
+      "activites": [
+        { "id": "f1", "nom": "Remparts de la médina", "description": "Balade sur les remparts de la médina de Sfax.", "prix": 0, "ouvert": true, "photo": "images-tunis/rempart-sfax.jfif" },
+        { "id": "f2", "nom": "Grande Mosquée de Sfax", "description": "Visite de la grande mosquée et de son minaret.", "prix": 2, "ouvert": true, "photo": "images-tunis/mosq-sfex.jpg" },
+        { "id": "f3", "nom": "Souk artisanal", "description": "Découverte des artisans locaux dans la médina.", "prix": 0, "ouvert": true, "photo": "images-tunis/souk-sfax.jpg" }
+      ],
+      "comments": [
+        { "nom": "Utilisateur1", "message": "Une médina très bien préservée, moins touristique que celle de Tunis." },
+        { "nom": "Utilisateur2", "message": "Beaucoup d’authenticité, j’ai aimé me promener sans but." }
+      ]
+    },
+    {
+      "id": "medina-mahdia",
+      "nom": "Médina de Mahdia",
+      "photo": "images-tunis/mahdia.jfif",
+      "DateCreation": "1100-01-01T00:00:00.000Z",
+      "Ouvert": true,
+      "localisation": "Mahdia, Tunisie",
+      "MontantPrevu": 4,
+      "latitude": 35.5040,
+      "longitude": 11.0622,
+      "activites": [
+        { "id": "m1", "nom": "Skifa El Kahla", "description": "Visite de la porte historique Skifa El Kahla, entrée principale de la médina.", "prix": 1, "ouvert": true, "photo": "images-tunis/skifa-mahdia.jpg" },
+        { "id": "m2", "nom": "Promenade dans la médina", "description": "Balade dans les ruelles blanches et maisons typiques.", "prix": 0, "ouvert": true, "photo": "images-tunis/ruelle.jpg" },
+        { "id": "m3", "nom": "Marché local", "description": "Visite du marché local des artisans et pêcheurs.", "prix": 0, "ouvert": true, "photo": "images-tunis/souk-mahdia.jpg" }
+      ],
+      "comments": [
+        { "nom": "Utilisateur1", "message": "La médina est très paisible et authentique." },
+        { "nom": "Utilisateur2", "message": "J’ai vraiment aimé la vue sur la mer depuis les ruelles." }
+      ]
+    },
+    {
+      "id": "medina-monastir",
+      "nom": "Médina de Monastir",
+      "photo": "images-tunis/monastir.jfif",
+      "DateCreation": "1096-01-01T00:00:00.000Z",
+      "Ouvert": true,
+      "localisation": "Monastir, Tunisie",
+      "MontantPrevu": 2,
+      "latitude": 35.7774,
+      "longitude": 10.8263,
+      "activites": [
+        { "id": "mo1", "nom": "Visite du Ribat", "description": "Découverte du ribat, sa tour et ses remparts.", "prix": 2, "ouvert": true, "photo": "images-tunis/rempart-monastir.jpg" },
+        { "id": "mo2", "nom": "Musée du ribat", "description": "Visite du petit musée dans le Ribat.", "prix": 3, "ouvert": true, "photo": "images-tunis/ribat-monastir.jpg" },
+        { "id": "mo3", "nom": "Balade sur les remparts", "description": "Promenade le long des remparts avec vue sur la mer.", "prix": 0, "ouvert": true, "photo": "images-tunis/tour-monastir.jfif" }
+      ],
+      "comments": [
+        { "nom": "Utilisateur1", "message": "Superbe panorama depuis le ribat." },
+        { "nom": "Utilisateur2", "message": "Ambiance paisible et historique." }
+      ]
+    },
+    {
+      "id": "medina-bizerte",
+      "nom": "Médina de Bizerte",
+      "photo": "images-tunis/bizerte.jfif",
+      "DateCreation": "1000-01-01T00:00:00.000Z",
+      "Ouvert": true,
+      "localisation": "Bizerte, Tunisie",
+      "MontantPrevu": 0,
+      "latitude": 37.2746,
+      "longitude": 9.8739,
+      "activites": [
+        { "id": "b1", "nom": "Port de la médina", "description": "Promenade dans le vieux port et les quais.", "prix": 0, "ouvert": true, "photo": "images-tunis/port-bizerte.jfif" },
+        { "id": "b2", "nom": "Visite de la Kasbah", "description": "Découverte de la kasbah fortifiée de Bizerte.", "prix": 1, "ouvert": true, "photo": "images-tunis/kasbah.jpg" },
+        { "id": "b3", "nom": "Souk traditionnel", "description": "Balade dans le souk avec artisanat local et produits de la mer.", "prix": 0, "ouvert": true, "photo": "images-tunis/souk-bizerte.jpg" }
+      ],
+      "comments": [
+        { "nom": "Utilisateur1", "message": "Les quais sont très charmants au coucher du soleil." },
+        { "nom": "Utilisateur2", "message": "La kasbah offre une belle vue sur la ville et la mer." }
+      ]
+    },
+    {
+      "id": "medina-nabeul",
+      "nom": "Médina de Nabeul",
+      "photo": "images-tunis/nabeul.jpg",
+      "DateCreation": "1100-01-01T00:00:00.000Z",
+      "Ouvert": true,
+      "localisation": "Nabeul, Tunisie",
+      "MontantPrevu": 0,
+      "latitude": 36.4506,
+      "longitude": 10.7368,
+      "activites": [
+        { "id": "n1", "nom": "Atelier poterie", "description": "Visite d’un atelier de poterie traditionnelle.", "prix": 5, "ouvert": true, "photo": "images-tunis/poetrie-nabeul.jpg" },
+        { "id": "n2", "nom": "Souk des céramiques", "description": "Découverte des céramiques colorées et des potiers locaux.", "prix": 0, "ouvert": true, "photo": "images-tunis/ceramique.jpg" },
+        { "id": "n3", "nom": "Promenade artisanale", "description": "Balade dans la médina pour voir les artisans tisserands et céramistes.", "prix": 0, "ouvert": true, "photo": "images-tunis/souk-nabeul.jpg" }
+      ],
+      "comments": [
+        { "nom": "Utilisateur1", "message": "Les céramiques sont magnifiques et très colorées." },
+        { "nom": "Utilisateur2", "message": "Super endroit pour acheter des souvenirs artisanaux." }
+      ]
+    },
+    {
+      "id": "medina-hammamet",
+      "nom": "Médina de Hammamet",
+      "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/7a/ab/3b/caption.jpg?w=1400&h=-1&s=1",
+      "DateCreation": "1200-01-01T00:00:00.000Z",
+      "Ouvert": true,
+      "localisation": "Hammamet, Tunisie",
+      "MontantPrevu": 0,
+      "latitude": 36.4020,
+      "longitude": 10.6250,
+      "activites": [
+        { "id": "h1", "nom": "Visite des remparts", "description": "Balade sur les remparts de la médina de Hammamet.", "prix": 2, "ouvert": true, "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/7a/a4/18/caption.jpg?w=1400&h=-1&s=1" },
+        { "id": "h2", "nom": "Souk de Hammamet", "description": "Marché local artisanal : poterie, parfums, tapis.", "prix": 0, "ouvert": true, "photo": "https://www.revigorate.com/images/Medina-souks-in-Hammamet.jpg" },
+        { "id": "h3", "nom": "Atelier tissage", "description": "Découverte du tissage traditionnel dans un atelier local.", "prix": 8, "ouvert": true, "photo": "https://clustersahel.creativetunisia.tn/wp-content/uploads/2021/12/MULTI-FOUTA-4.jpeg" }
+      ],
+      "comments": [
+        { "nom": "Utilisateur1", "message": "Superbe pour flâner en soirée." },
+        { "nom": "Utilisateur2", "message": "Ambiance relaxante et touristique mais authentique." }
+      ]
+    },
+    {
+      "id": "medina-kef",
+      "nom": "Médina de Kef",
+      "photo": "https://www.siccaveneria.com/build/uploads/images/5f2c9455217ee432968289.jpg",
+      "DateCreation": "1100-01-01T00:00:00.000Z",
+      "Ouvert": true,
+      "localisation": "Le Kef, Tunisie",
+      "MontantPrevu": 0,
+      "latitude": 36.1058,
+      "longitude": 8.7096,
+      "activites": [
+        { "id": "kef1", "nom": "Fort du Kef", "description": "Visite du fort pour une vue panoramique sur la région.", "prix": 3, "ouvert": true, "photo": "https://www.siccaveneria.com/build/uploads/images/5f4776e2567e1914774875.jpg" },
+        { "id": "kef2", "nom": "Vieilles ruelles", "description": "Balade dans les ruelles de la médina du Kef.", "prix": 0, "ouvert": true, "photo": "https://img.freepik.com/photos-premium/ancienne-medina-mahdia-tunisie_770311-1438.jpg" },
+        { "id": "kef3", "nom": "Musée local", "description": "Découverte du musée d’histoire du Kef.", "prix": 2, "ouvert": true, "photo": "https://www.siccaveneria.com/build/uploads/patrimoines/5f2c8d06d77bd475461247.jpg" }
+      ],
+      "comments": [
+        { "nom": "Utilisateur1", "message": "Le Kef est très calme et offre des paysages superbes." },
+        { "nom": "Utilisateur2", "message": "Le fort est vraiment impressionnant." }
+      ]
+    }
+  ],
+  "admins": [
+    { "login": "samar", "password": "samar2025" },
+    { "login": "sarra", "password": "sarah001" },
+    { "login": "hassen", "password": "1234" },
+    { "login": "aymen", "password": "aymen123" }
+  ]
+}
