@@ -1,0 +1,53 @@
+
+.medinas{
+ display: grid;
+    grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+
+}
+div{
+     
+    width: 100%;
+} .container{
+    display: flex;
+
+}
+
+.recherche{
+    width: 30%;
+    height: 40px;
+    margin-right: 70px;
+
+}
+
+
+.medina{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.medina:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+ img {
+    width: 100%;
+    height: 220px;
+}
+
+.medina :hover img {
+    transform: scale(1.05);
+}
+
+.medina h3 {
+    padding: 20px;
+ font-size: 20px;
+    font-weight: 700;
+    color: #333;
+    text-align: center;
+}
+
+
+

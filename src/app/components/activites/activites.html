@@ -1,0 +1,47 @@
+<div class="container">
+  <app-nav></app-nav>
+  <div class="med">
+    <h2>{{ medina?.nom |etoile:3 }}</h2>
+    <img [src]="medina?.photo" alt="{{ medina?.nom }}">
+    <div class="weather">
+      <h3>Météo ajourd'hui en {{medina?.nom?.replace("Médina de","")}}</h3>
+      <p>ciel: {{ weather.weather[0].description }}</p>
+      <p>Vent: {{ weather.wind.speed }} m/s</p>
+    </div>
+    <p>Localisation: {{ medina?.localisation }}</p>
+    <p>Date de création: {{ medina?.DateCreation|date}}</p>
+    <p>Ouvert: {{ medina?.Ouvert ? 'Oui' : 'Non' }}</p>
+    <div class="Activités">
+      <h3>Activités</h3>
+      <ul>
+        @for (act of medina?.activites; track act){
+        <li>
+
+          <img [src]="act.photo" alt="">
+          {{ act.nom }} - {{ act.prix |prix}}
+        </li>
+        }
+
+      </ul>
+    </div>
+
+    <h3>Commentaires</h3>
+    <ul>
+      @for (comment of medina?.comments;track comment){
+      <li>
+        <strong>{{ comment.nom }}:</strong> {{ comment.message }}
+      </li>
+      }
+
+    </ul>
+    <form [formGroup]="cmntrForm" (ngSubmit)="ajouterCmntr()">
+      <div class="input-group mb-3">
+        <input type="text" class="form-control" placeholder="Taper ici" aria-label="Recipient's username"
+          aria-describedby="button-addon2" formControlName="cmntr">
+        <button class="btn btn-outline-secondary" type="submit" id="button-addon2">partager mon experience</button>
+      </div>
+    </form>
+  </div>
+
+
+</div>

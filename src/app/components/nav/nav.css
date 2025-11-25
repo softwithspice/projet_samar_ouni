@@ -1,0 +1,25 @@
+
+
+a {
+  display: block;
+  width: 100%;
+  padding: 15px 25px;
+  margin: 10px 0;
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #2c3e50;
+
+  border-left: 4px solid #198754;
+  border-radius: 8px;
+}
+
+a:hover {
+  background: linear-gradient( #198754, #20c997);
+  color: #fff;
+  transform: translateX(10px);
+  box-shadow: 0 4px 12px rgba(25, 135, 84, 0.5);
+}
+
+
+

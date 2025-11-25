@@ -1,0 +1,6 @@
+<div>
+    @for (med of medinas ; track med) { 
+        <a [routerLink]="['/menu/activites',med.id]">{{med.nom}}</a>
+         <br>
+    }
+</div>
